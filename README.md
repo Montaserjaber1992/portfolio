@@ -20,3 +20,5 @@ A personal website created using HTML and CSS to showcase my skills and projects
 
 - GitHub Pages
 
+##pet Shop proiect  
+ A basic HTML website for  apet  shop. thop. this prioie
